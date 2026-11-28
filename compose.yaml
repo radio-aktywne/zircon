@@ -1,0 +1,15 @@
+services:
+  zircon:
+    build:
+      context: ./
+      network: host
+    environment:
+      - "ZIRCON__CREDENTIALS__USER__PASSWORD=${ZIRCON__CREDENTIALS__USER__PASSWORD:-password}"
+      - "ZIRCON__SERVER__HOST=${ZIRCON__SERVER__HOST:-0.0.0.0}"
+      - "ZIRCON__SERVER__PORT=${ZIRCON__SERVER__PORT:-40020}"
+    network_mode: host
+    volumes:
+      - data:/database/data/
+
+volumes:
+  data: {}
