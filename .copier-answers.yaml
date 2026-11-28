@@ -1,0 +1,15 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 0.3.0
+_src_path: gh:radio-aktywne/template-database-postgres
+accountname: radio-aktywne
+databasename: zircon
+description: Website content database 📝
+docs: true
+docsurl: https://radio-aktywne.github.io/zircon
+envprefix: ZIRCON
+imagename: databases/zircon
+port: 40020
+registry: true
+releases: true
+reponame: zircon
+repourl: https://github.com/radio-aktywne/zircon
